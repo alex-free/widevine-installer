@@ -1,0 +1,6 @@
+Package: wvinst
+Version: 1.0
+Maintainer: Alex Free
+Architecture: all
+Homepage: https://github.com/alex-free/widevine-installer
+Description: Installs Widevine DRM for chromium based browsers on Linux.
